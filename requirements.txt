@@ -1,0 +1,13 @@
+# Базовые зависимости MCP
+mcp>=1.0.0
+
+# Для стандартной версии (mcp_sse_server.py)
+starlette>=0.27.0
+uvicorn[standard]>=0.24.0
+
+# Для FastMCP версии (mcp_fastmcp_server.py) - рекомендуется
+fastmcp>=0.1.0
+
+# Общие зависимости
+httpx>=0.25.0
+python-dotenv>=1.0.0
